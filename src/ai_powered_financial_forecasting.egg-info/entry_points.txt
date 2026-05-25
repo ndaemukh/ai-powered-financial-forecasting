@@ -1,0 +1,3 @@
+[console_scripts]
+forecasting-app = financial_forecasting_app.server:main
+forecasting-pipeline = financial_forecasting.cli:main

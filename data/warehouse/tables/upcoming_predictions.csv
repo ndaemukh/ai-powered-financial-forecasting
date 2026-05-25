@@ -1,0 +1,6 @@
+date,symbol,forecast,lower_bound,upper_bound,lower_bound_95,upper_bound_95,horizon_day,model,target_family
+2018-02-08,AAPL,159.54,157.044,163.036,156.15900000000002,164.051,1,naive_last_close,rule_based
+2018-02-09,AAPL,159.54,157.044,163.036,156.15900000000002,164.051,2,naive_last_close,rule_based
+2018-02-12,AAPL,159.54,157.044,163.036,156.15900000000002,164.051,3,naive_last_close,rule_based
+2018-02-13,AAPL,159.54,157.044,163.036,156.15900000000002,164.051,4,naive_last_close,rule_based
+2018-02-14,AAPL,159.54,157.044,163.036,156.15900000000002,164.051,5,naive_last_close,rule_based

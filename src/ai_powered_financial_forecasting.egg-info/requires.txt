@@ -1,0 +1,14 @@
+joblib
+numpy
+pandas
+plotly
+scikit-learn
+
+[dev]
+pytest
+
+[modeling]
+prophet
+torch
+tensorflow
+optuna

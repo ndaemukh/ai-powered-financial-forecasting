@@ -1,0 +1,19 @@
+{
+  "dataset": "Plotly all_stocks_5yr subset",
+  "rows": 15108,
+  "symbols": [
+    "AAPL",
+    "AMZN",
+    "MSFT",
+    "JNJ",
+    "JPM",
+    "XOM",
+    "PG",
+    "UNH",
+    "CAT",
+    "HD",
+    "NVDA",
+    "DIS"
+  ],
+  "source": "https://raw.githubusercontent.com/plotly/datasets/master/all_stocks_5yr.csv"
+}

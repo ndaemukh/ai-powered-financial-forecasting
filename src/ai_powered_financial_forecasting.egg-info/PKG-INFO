@@ -1,0 +1,16 @@
+Metadata-Version: 2.4
+Name: ai-powered-financial-forecasting
+Version: 0.1.0
+Requires-Python: >=3.10
+Requires-Dist: joblib
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: plotly
+Requires-Dist: scikit-learn
+Provides-Extra: dev
+Requires-Dist: pytest; extra == "dev"
+Provides-Extra: modeling
+Requires-Dist: prophet; extra == "modeling"
+Requires-Dist: torch; extra == "modeling"
+Requires-Dist: tensorflow; extra == "modeling"
+Requires-Dist: optuna; extra == "modeling"
